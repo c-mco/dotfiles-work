@@ -1,6 +1,6 @@
 # dotfiles-work
 
-Zsh + Starship, Neovim, tmux, Ghostty and gh config for a macOS work machine.
+Zsh + Starship, Neovim, tmux, and Ghostty config for a macOS work machine.
 
 ## Install
 
@@ -21,4 +21,4 @@ Existing files are backed up to `<name>.bak.<timestamp>`.
 
 ## Neovim
 
-Needs 0.12+. See `~/.config/nvim/QUICKSTART.md` and `~/.config/nvim/sandbox/`.
+Needs 0.12+. See `~/.config/nvim/QUICKSTART.md`. Java support needs a JDK, which `install.sh` does not install.

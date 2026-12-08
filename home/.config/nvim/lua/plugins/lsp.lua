@@ -4,7 +4,7 @@ require("mason").setup()
 require("mason-lspconfig").setup({
 	ensure_installed = {
 		"lua_ls", "pyright", "bashls", "ts_ls",
-		"cssls", "html", "emmet_ls", "jsonls", "tailwindcss", "jdtls",
+		"cssls", "html", "jsonls", "jdtls",
 	},
 })
 require("mason-tool-installer").setup({

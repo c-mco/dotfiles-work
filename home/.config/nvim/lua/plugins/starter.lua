@@ -158,7 +158,6 @@ starter.setup({
 			{ name = "Live grep",          action = "lua require('fzf-lua').live_grep()",         section = "Actions" },
 			{ name = "Buffers",            action = "lua require('fzf-lua').buffers()",           section = "Actions" },
 			{ name = "New buffer",         action = "enew",                                       section = "Actions" },
-			{ name = "Sandbox tutorials",  action = "cd ~/.config/nvim/sandbox | edit README.md", section = "Actions" },
 			{ name = "Quickstart guide",   action = "edit ~/.config/nvim/QUICKSTART.md",          section = "Actions" },
 			{ name = "Config",             action = "edit ~/.config/nvim/init.lua",               section = "Actions" },
 			{ name = "Quit",               action = "qa",                                         section = "Actions" },

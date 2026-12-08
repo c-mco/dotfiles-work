@@ -17,7 +17,6 @@ LINKS=(
   .config/starship.toml
   .config/tmux/disk_bar.sh
   .config/ghostty/config
-  .config/gh/config.yml
   .config/nvim
 )
 
@@ -27,9 +26,9 @@ install_tools() {
     eval "$(/opt/homebrew/bin/brew shellenv)"
   fi
 
-  brew install git tmux neovim fzf zoxide starship eza bat ripgrep fd gh antidote openjdk@21
-  brew install --cask ghostty font-jetbrains-mono-nerd-font ||
-    echo "!! Ghostty or the font did not install; add them by hand if you need them."
+  brew install git tmux neovim fzf zoxide starship eza ripgrep fd gh antidote
+  brew install --cask ghostty ||
+    echo "!! Ghostty did not install; add it by hand if you need it."
 
   export NVM_DIR="$HOME/.nvm"
   if [[ ! -d "$NVM_DIR" ]]; then

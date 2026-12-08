@@ -2,19 +2,8 @@
 
 set -euo pipefail
 
-# Detect OS
-os=$(uname)
-
-if [[ "$os" == "Darwin" ]]; then
-  # macOS: APFS user data volume
-  read -r _ _ _ avail_g percent _ < <(df -g /System/Volumes/Data | awk 'NR==2 {print $1, $2, $3, $4, $5, $6}')
-elif [[ "$os" == "Linux" ]]; then
-  # Linux: root volume
-  read -r _ _ _ avail_g percent _ < <(df -h / | awk 'NR==2 {print $1, $2, $3, $4, $5, $6}')
-else
-  echo "❌ Unsupported OS: $os"
-  exit 1
-fi
+# APFS user data volume
+read -r _ _ _ avail_g percent _ < <(df -g /System/Volumes/Data | awk 'NR==2 {print $1, $2, $3, $4, $5, $6}')
 
 # Strip % sign
 used_pct="${percent%\%}"

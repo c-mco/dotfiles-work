@@ -35,10 +35,8 @@ miniclue.setup({
 		{ mode = "n", keys = "<leader>h", desc = "+hunks (git)" },
 		{ mode = "x", keys = "<leader>h", desc = "+hunks (git)" },
 		{ mode = "n", keys = "<leader>n", desc = "+notifications" },
-		{ mode = "n", keys = "<leader>q", desc = "+session" },
 		{ mode = "n", keys = "<leader>r", desc = "+refactor" },
 		{ mode = "n", keys = "<leader>u", desc = "+ui" },
-		{ mode = "n", keys = "<leader>x", desc = "+trouble" },
 	},
 	window = { delay = 300 },
 })

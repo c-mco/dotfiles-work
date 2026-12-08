@@ -82,9 +82,6 @@ Virtual diagnostic lines appear only under the active line to avoid visual clutt
 - **`[d` / `]d`**: Jump to previous / next diagnostic.
 - **`<leader>de`**: Open floating details for diagnostic on current line.
 - **`<leader>fd`**: Filter buffer diagnostics in fzf.
-- **`<leader>xx`**: Toggle Trouble workspace diagnostics panel.
-- **`<leader>xb`**: Toggle Trouble current buffer diagnostics.
-- **`<leader>xs`**: Toggle document symbol outline (functions, classes).
 
 ---
 
@@ -111,12 +108,6 @@ The completion menu appears automatically as you type (combining LSP, filepaths,
 - **`<leader>hp`**: Preview hunk diff inline.
 - **`<leader>hb`**: Show git blame line with full commit details.
 
-### Git UIs
-- **`<leader>gg`**: Open **Neogit** (full-featured Magit-style interactive Git client).
-- **`<leader>gv`**: Open **Diffview** (side-by-side git diff interface).
-- **`<leader>gf`**: Git file history for current file.
-- **`<leader>gF`**: Entire repository git history.
-
 ---
 
 ## ✂️ Editing Superpowers (mini.nvim)
@@ -138,14 +129,9 @@ The completion menu appears automatically as you type (combining LSP, filepaths,
 
 ---
 
-## 🧰 Sessions, History & Terminal
+## 🧰 Terminal & Notifications
 
 - **`<leader>t`**: Toggle floating terminal (`Esc Esc` returns to normal mode, leaving single `Esc` for CLI programs).
-- **`<leader>uu`**: Toggle Undotree visual undo branch history.
-- **`<leader>qs`**: Save current session.
-- **`<leader>ql`**: Restore last session.
-- **`<leader>qS`**: Select from saved sessions.
-- **`<leader>qd`**: Disable session saving for current exit.
 - **`<leader>nh`**: View notification history.
 
 ---
