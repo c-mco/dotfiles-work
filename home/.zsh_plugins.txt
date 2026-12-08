@@ -1,0 +1,27 @@
+# ---------------------------------------------------------
+# 1. CORE COMPLETIONS & LIBRARIES
+# ---------------------------------------------------------
+
+zsh-users/zsh-completions             # Massive library of tab completions
+belak/zsh-utils path:completion       # Helper for better completion defaults
+
+# ---------------------------------------------------------
+# 2. SUGGESTIONS & SEARCH
+# ---------------------------------------------------------
+
+zsh-users/zsh-autosuggestions         # Grey ghost text suggestions
+zsh-users/zsh-history-substring-search # Powers Up/Down arrow search
+
+# ---------------------------------------------------------
+# 3. SYNTAX HIGHLIGHTING (Usually goes last...)
+# ---------------------------------------------------------
+
+zdharma-continuum/fast-syntax-highlighting kind:defer
+
+# ---------------------------------------------------------
+# 4. ENHANCED UI (Actually goes last for fzf-tab)
+# ---------------------------------------------------------
+# fzf-tab MUST be loaded after compinit is called in your .zshrc,
+# or at the very end of the plugin list to hook into the system.
+
+Aloxaf/fzf-tab

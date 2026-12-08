@@ -1,0 +1,6 @@
+.DS_Store
+*.bak
+*.bak.*
+*.swp
+node_modules/
+.zshrc.local
